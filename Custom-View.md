@@ -1,0 +1,1 @@
+you can use custom ImageView from vinci library 
