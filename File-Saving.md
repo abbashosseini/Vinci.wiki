@@ -26,6 +26,13 @@ Storage store = Vinci.base(context).process().load(uri).file();
 Log.e("FileObject", store.FileObject().toString());
 ```
 
+or when done with the file you can delete it with `remove()` method
+
+```java
+Storage store = Vinci.base(context).process().load(uri).file();
+Log.e("Deleted : ", oolean.toString(store.remove()));
+```
+ 
 and last one you want get bitmap from current url you can use `getBitmap()` from `Storage` class 
 
 ```java
