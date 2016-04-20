@@ -6,11 +6,6 @@ if you are wanna get bitmap or get Exception if is happen during loading when yo
 public class tab extends RecyclerView.Adapter<tab1.ViewHolder> implements Request{
 
     @Override
-    public ViewHolder onCreateViewHolder(ViewGroup viewGroup,int i){
-      ...
-    }
-
-    @Override
     public void onBindViewHolder(final ViewHolder viewHolder, final int i) {
 
         String uri = mItems.get(i);
@@ -23,11 +18,6 @@ public class tab extends RecyclerView.Adapter<tab1.ViewHolder> implements Reques
     }
 
     @Override
-    public int getItemCount(){
-        ...
-    }
-
-    @Override
     public void onSuccess(Bitmap bitmap) {
         //bitmap
     }
@@ -36,11 +26,6 @@ public class tab extends RecyclerView.Adapter<tab1.ViewHolder> implements Reques
     public void onFailure(Throwable e) {
       //exception
     }
-
-    public class ViewHolder extends RecyclerView.ViewHolder {
-      ...
-    }
-
 }
 
 
