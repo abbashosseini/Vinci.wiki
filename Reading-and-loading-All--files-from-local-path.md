@@ -1,4 +1,4 @@
-you can get lsit of bitmap object or list of file objecy in UI thread but its not going to happen because the UI thread dont have knowledge if any object there you wanna to access to dispaled  some where so so this you have 3 ways but i like this 2 ways 
+you can get list of bitmap object or list of file object in `UI thread` but its not going to _display_ any of them because the `UI thread` dont have **knowledge** if any object there you wanna to access to _displayed_  some where so this you have 3 ways but i like this 2 ways 
 
 ## one
 
@@ -39,3 +39,7 @@ Vinci
            });
 
 ```
+
+## three
+
+use `Bundle`
