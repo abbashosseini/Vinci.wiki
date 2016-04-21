@@ -32,7 +32,7 @@ some time happen device have memory problem you wanna delete all file `clear()` 
 
 ```java
 
-// delete caching file with http url
+// delete all caching file (internalStorage/Vinci/cache)
 
 Vinci
             .base(context)
