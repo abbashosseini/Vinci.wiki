@@ -19,11 +19,11 @@ if you wanna remove/delete from cache folder `remove()` method can do it for you
 
 ```java
 
-// get caching file as File Object
+// delete caching file with http url
 
 boolean isDeleted = Vinci
                        .base(context)
                        .process()
                        .cache()
-                       .remove(uri);
+                       .remove(url);
 ```
