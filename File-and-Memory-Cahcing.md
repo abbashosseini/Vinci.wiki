@@ -27,3 +27,17 @@ boolean isDeleted = Vinci
                        .cache()
                        .remove(url);
 ```
+
+some time happen device have memory problem you wanna delete all file `clear()` method can do that for you 
+
+```java
+
+// delete caching file with http url
+
+Vinci
+            .base(context)
+            .process()
+            .cache()
+            .clear();
+```
+
