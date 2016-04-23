@@ -1,4 +1,4 @@
-Welcome to the **Vinci** wiki! **this is old wiki i will updated **
+Welcome to the _Vinci_ wiki!
 
 > Vinci android library for Image Caching and Image Loading and its created multiThreading and make use of Concurrency for speedup the process and this library are inspiration from bad practice usually programmer do ( save/Store images as byte array in SQLite DB )
 
