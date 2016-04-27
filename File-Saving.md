@@ -33,16 +33,16 @@ Storage store = Vinci.base(context).process().load(uri).file();
 Log.e("Deleted : ", Boolean.toString(store.remove()));
 ```
  
-or you want delete all image you save in `Vinci/Files` you can use `deleteAll()` method 
+or you want delete all image you save in `Vinci/Files` you can use `deleteAll()` method from `Files` class and you can access it from `loader` class with method `files`
 
 
 ```java
-Storage store = Vinci.base(context).process().load(uri).file();
+Files store = Vinci.base(context).process().files();
 store.deleteAll();
 
 //or
 
-Vinci.base(context).process().load(uri).file().deleteAll();
+Vinci.base(context).process().files().deleteAll();
 ```
 
 and last one you want get bitmap from current url you can use `getBitmap()` from `Storage` class 
